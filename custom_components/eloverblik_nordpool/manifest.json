@@ -1,13 +1,14 @@
 {
   "domain": "eloverblik_nordpool",
-  "name": "Eloverblik Nordpool Integration",
+  "name": "Eloverblik Nordpool Integration@MrMitch667",
   "after_dependencies": ["recorder"],
   "codeowners": ["@GKHerping"],
+  "forkowner": ["@MrMitch667"],
   "config_flow": true,
   "dependencies": ["nordpool"],
-  "documentation": "https://github.com/GKHerping/eloverblik-nordpool/blob/main/README.md",
+  "documentation": "https://github.com/MrMitch667/eloverblik-nordpool/blob/main/README.md",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/GKHerping/eloverblik-nordpool/issues",
+  "issue_tracker": "https://github.com/MrMitch667/eloverblik-nordpool/issues",
   "requirements": [],
   "version": "1.0.0"
 }
